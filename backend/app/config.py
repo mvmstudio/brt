@@ -6,7 +6,7 @@ from pydantic_settings import BaseSettings
 class Settings(BaseSettings):
     openai_api_key: str = ""
     groq_api_key: str = ""
-    groq_proxy_url: str = "socks5h://mvm:Gdansk2026px@37.28.156.30:17580"
+    groq_proxy_url: str | None = None
     groq_model: str = "llama-3.3-70b-versatile"
     qdrant_url: str = "http://localhost:6333"
     qdrant_collection: str = "brt_book"
